@@ -18,10 +18,6 @@ A web app (plain HTML/CSS/JS, no dependencies) to track your streak of days with
 ## Privacy
 Everything is stored in your browser's `localStorage`. There is no server and no analytics.
 
-## Publish on GitHub Pages
-1. Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
-2. Open `https://YOUR_USERNAME.github.io/REPO_NAME/`.
-
 ## Disclaimer
 This app is a support tool, not a substitute for a professional. If it is hard, talk to a psychologist or someone you trust.
 
