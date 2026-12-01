@@ -18,10 +18,6 @@ Aplicació web (HTML/CSS/JS pur, sense dependències) per dur es compte de sa te
 ## Privacitat
 Tot es guarda a `localStorage` des teu navegador. No hi ha servidor ni analítiques.
 
-## Publicar a GitHub Pages
-1. Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
-2. Obri `https://EL_TEU_USUARI.github.io/NOM_REPO/`.
-
 ## Avís
 Aquesta aplicació és una ajuda, no substitueix un professional. Si te costa molt, parla amb un psicòleg o amb algú de confiança.
 
