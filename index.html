@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Racha Libre</title><meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="lock" hidden><div class="card lockbox"><h2 data-i="enterPin"></h2><input id="pinIn" type="password" inputmode="numeric" maxlength="8" autocomplete="off"><button id="unlockBtn" data-i="unlock"></button><p id="pinErr" class="small err"></p></div></div>
+
+<header>
+ <h1>🔥 <span data-i="title"></span></h1>
+ <div class="tools">
+  <select id="lang" aria-label="Language"><option value="es">Castellano</option><option value="me">Menorquí</option><option value="en">English</option></select>
+  <button class="sec" id="themeBtn" aria-label="Theme">🌙</button>
+ </div>
+</header>
+<p class="small center" id="quote"></p>
+
+<main>
+<section class="card hero">
+ <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="rbg"/><circle id="rfg" cx="60" cy="60" r="52" class="rfg"/></svg>
+  <div class="rin"><div class="big" id="days">0</div><div class="small" data-i="daysClean"></div></div></div>
+ <div class="center" id="hms"></div>
+ <div class="stats">
+  <div><b id="best">0</b><span data-i="best"></span></div>
+  <div><b id="total">0</b><span data-i="relapses"></span></div>
+  <div><b id="hours">0</b><span data-i="hours"></span></div>
+  <div><b id="rate">0%</b><span data-i="rate"></span></div>
+ </div>
+ <label class="small" data-i="start"></label><input type="datetime-local" id="start">
+ <div class="row"><button id="saveStart" data-i="saveStart"></button><button class="sec" id="relapseBtn" data-i="relapse"></button></div>
+</section>
+
+<section class="card"><h2>🎯 <span data-i="next"></span></h2><div class="small" id="nextTxt"></div><div class="bar"><i id="nextBar"></i></div>
+ <h2 class="mt">🏅 <span data-i="achievements"></span></h2><div class="badges" id="badges"></div></section>
+
+<section class="card"><h2>✅ <span data-i="checkin"></span></h2>
+ <label class="small" data-i="mood"></label><select id="mood"></select>
+ <label class="small" data-i="urge"></label><select id="urge"></select>
+ <label class="small" data-i="triggers"></label><div class="chips" id="trig"></div>
+ <textarea id="note" rows="2"></textarea>
+ <button id="checkBtn" data-i="save"></button><ul id="log"></ul></section>
+
+<section class="card"><h2>🧩 <span data-i="habits"></span></h2><div id="habits"></div><div class="bar"><i id="habBar"></i></div></section>
+
+<section class="card"><h2>📈 <span data-i="chart"></span></h2><svg id="chart" viewBox="0 0 300 120" class="chart"></svg>
+ <p class="small" data-i="chartLeg"></p><h2 class="mt">⚡ <span data-i="trigStats"></span></h2><div id="tstats"></div></section>
+
+<section class="card"><h2>📅 <span data-i="calendar"></span></h2><div class="cal" id="cal"></div><p class="small" data-i="calLeg"></p></section>
+
+<section class="card"><h2>💪 <span data-i="reasons"></span></h2><div class="row"><input id="reason"><button class="fx" id="addReason" data-i="add"></button></div><ul id="reasons"></ul>
+ <h2 class="mt">✉️ <span data-i="letter"></span></h2><textarea id="letter" rows="3"></textarea><button class="sec" id="saveLetter" data-i="save"></button></section>
+
+<section class="card"><h2>🛡️ <span data-i="rules"></span></h2><div class="row"><input id="rule"><button class="fx" id="addRule" data-i="add"></button></div><ul id="rules"></ul><p class="small" data-i="tipsTxt"></p></section>
+
+<section class="card"><h2>🔒 <span data-i="pin"></span></h2><div class="row"><input id="newPin" type="password" inputmode="numeric" maxlength="8"><button id="setPin" data-i="setPin"></button><button class="sec" id="rmPin" data-i="rmPin"></button></div><p class="small" id="pinMsg"></p></section>
+
+<section class="card"><h2>💾 <span data-i="data"></span></h2><div class="row"><button class="sec" id="exp" data-i="export"></button><button class="sec" id="impBtn" data-i="import"></button><button class="red" id="wipe" data-i="wipe"></button></div>
+ <input type="file" id="imp" hidden accept=".json"><p class="small" data-i="privacy"></p></section>
+<footer class="small center" data-i="disclaimer"></footer>
+</main>
+
+<button id="panicBtn" class="red"><span data-i="panicBtn"></span></button>
+<div id="panic" hidden><div class="pwrap"><h1 data-i="panicTitle"></h1><p data-i="panicTxt"></p>
+ <div id="circle"></div><h2 id="cd">10:00</h2>
+ <div class="card"><h3 data-i="doNow"></h3><p id="action" class="act"></p><button class="sec" id="otherAct" data-i="another"></button></div>
+ <div class="card left"><h3 data-i="yourReasons"></h3><ul id="pr"></ul><p id="pletter" class="small"></p><p><span data-i="youHave"></span> <b id="pd">0</b> <span data-i="daysWord"></span>.</p></div>
+ <div class="row"><button id="won" data-i="won"></button><button class="sec" id="closeP" data-i="close"></button></div></div></div>
+<script src="i18n.js"></script><script src="app.js"></script></body></html>

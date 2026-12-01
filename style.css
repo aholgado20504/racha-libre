@@ -1,0 +1,30 @@
+:root{--bg:#0f172a;--card:#1e293b;--in:#0f172a;--txt:#e2e8f0;--mut:#94a3b8;--ac:#22c55e;--acT:#04210f;--red:#ef4444;--bd:#334155}
+[data-theme=light]{--bg:#f1f5f9;--card:#fff;--in:#f1f5f9;--txt:#0f172a;--mut:#64748b;--ac:#16a34a;--acT:#fff;--bd:#cbd5e1}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--txt);transition:background .3s}
+header{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:auto;padding:14px 15px 0}h1{margin:0;font-size:1.4rem}
+.tools{display:flex;gap:8px}.tools select{width:auto}
+main{max-width:900px;margin:auto;padding:15px 15px 110px;display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.hero{grid-column:1/-1}.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 2px 10px #0002}
+h2{margin:0 0 10px;font-size:1.1rem}.mt{margin-top:16px}.center{text-align:center}.left{text-align:left}.small{font-size:.85rem;color:var(--mut)}.err{color:var(--red)}
+.ring{position:relative;width:200px;height:200px;margin:auto}.ring svg{transform:rotate(-90deg)}
+.rbg,.rfg{fill:none;stroke-width:9}.rbg{stroke:var(--in)}.rfg{stroke:var(--ac);stroke-linecap:round;stroke-dasharray:326.7;stroke-dashoffset:326.7;transition:stroke-dashoffset 1s}
+.rin{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.big{font-size:3.6rem;font-weight:800;color:var(--ac);line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0;text-align:center}.stats div{background:var(--in);border-radius:10px;padding:10px}.stats b{display:block;font-size:1.3rem}.stats span{font-size:.8rem;color:var(--mut)}
+button{background:var(--ac);color:var(--acT);border:0;border-radius:8px;padding:9px 14px;font-weight:700;cursor:pointer;font-size:.95rem}button:hover{filter:brightness(1.1)}
+button.sec{background:var(--bd);color:var(--txt)}button.red{background:var(--red);color:#fff}button.fx{flex:0}
+input,textarea,select{width:100%;padding:9px;border-radius:8px;border:1px solid var(--bd);background:var(--in);color:var(--txt);margin:4px 0;font:inherit}
+.bar{height:12px;background:var(--in);border-radius:6px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--ac);width:0;transition:width .5s}
+.badges,.chips{display:flex;flex-wrap:wrap;gap:8px}.badge{padding:6px 10px;border-radius:20px;background:var(--in);color:var(--mut);font-size:.85rem}.badge.on{background:var(--ac);color:var(--acT);font-weight:700}
+.chip{padding:6px 10px;border-radius:20px;background:var(--in);border:1px solid var(--bd);cursor:pointer;font-size:.85rem;user-select:none}.chip.on{background:var(--red);color:#fff;border-color:var(--red)}
+.cal{display:grid;grid-template-columns:repeat(15,1fr);gap:4px}.cal span{aspect-ratio:1;border-radius:4px;background:var(--in)}.cal .ok{background:var(--ac)}.cal .bad{background:var(--red)}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}.row>.fx{flex:0}
+li{margin:6px 0}li a{color:var(--red);text-decoration:none;cursor:pointer}
+.hab{display:flex;gap:8px;align-items:center;padding:5px 0}.hab input{width:auto}
+.tr{display:flex;align-items:center;gap:8px;font-size:.85rem;margin:4px 0}.tr i{display:block;height:8px;background:var(--red);border-radius:4px}
+.chart text{fill:var(--mut);font-size:8px}
+#panicBtn{position:fixed;right:16px;bottom:16px;width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 0 var(--red);animation:p 2s infinite;z-index:5}
+@keyframes p{70%{box-shadow:0 0 0 18px transparent}}
+#panic{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;padding:20px;text-align:center}.pwrap{max-width:540px;margin:auto;display:grid;gap:12px}
+#circle{width:170px;height:170px;border-radius:50%;background:var(--ac);color:var(--acT);margin:10px auto;display:flex;align-items:center;justify-content:center;font-weight:800;transition-property:transform;transition-timing-function:ease-in-out}
+.act{font-size:1.2rem}#lock{position:fixed;inset:0;background:var(--bg);z-index:20;display:flex;align-items:center;justify-content:center}.lockbox{width:300px;text-align:center}
+[hidden]{display:none!important}
