@@ -6,9 +6,5 @@ Web app (HTML/CSS/JS puro, sin dependencias) para llevar la cuenta de tu racha s
 
 **Privacidad:** todo se guarda en `localStorage`; no hay servidor ni analíticas.
 
-## Publicar en GitHub Pages
-1. Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
-2. Abre `https://TU_USUARIO.github.io/NOMBRE_REPO/`.
-
 ## Licencia
 MIT
