@@ -1,11 +1,11 @@
 (function(){
 const M={
-es:{h_meditate:'Meditar 5 minutos',h_read:'Leer 15 minutos',h_study:'Estudiar o practicar algo (código, redes...)',h_meal:'Comer sano',h_friend:'Hablar con un amigo o familiar',h_tidy:'Ordenar mi espacio',h_gratitude:'Anotar algo bueno del día',habNewPH:'Tu propio hábito (ej: tocar la guitarra)'},
-me:{h_meditate:'Meditar 5 minuts',h_read:'Llegir 15 minuts',h_study:'Estudiar o practicar qualque cosa (codi, xarxes...)',h_meal:'Menjar sa',h_friend:'Parlar amb un amic o familiar',h_tidy:'Ordenar es meu espai',h_gratitude:'Anotar una cosa bona des dia',habNewPH:'Es teu propi hàbit (p. ex.: tocar sa guitarra)'},
-en:{h_meditate:'Meditate for 5 minutes',h_read:'Read for 15 minutes',h_study:'Study or practice something (code, networking...)',h_meal:'Eat healthy',h_friend:'Talk to a friend or family member',h_tidy:'Tidy my space',h_gratitude:'Write down something good from the day',habNewPH:'Your own habit (e.g. play guitar)'}};
+es:{h_meditate:'Meditar 5 minutos',h_read:'Leer 15 minutos',h_study:'Estudiar o practicar algo (código, redes...)',h_meal:'Comer sano',h_friend:'Hablar con un amigo o familiar',h_tidy:'Ordenar mi espacio',h_gratitude:'Anotar algo bueno del día',h_gf:'Tener novia 💕',habNewPH:'Tu propio hábito (ej: tocar la guitarra)'},
+me:{h_meditate:'Meditar 5 minuts',h_read:'Llegir 15 minuts',h_study:'Estudiar o practicar qualque cosa (codi, xarxes...)',h_meal:'Menjar sa',h_friend:'Parlar amb un amic o familiar',h_tidy:'Ordenar es meu espai',h_gratitude:'Anotar una cosa bona des dia',h_gf:'Tenir núvia 💕',habNewPH:'Es teu propi hàbit (p. ex.: tocar sa guitarra)'},
+en:{h_meditate:'Meditate for 5 minutes',h_read:'Read for 15 minutes',h_study:'Study or practice something (code, networking...)',h_meal:'Eat healthy',h_friend:'Talk to a friend or family member',h_tidy:'Tidy my space',h_gratitude:'Write down something good from the day',h_gf:'Have a girlfriend 💕',habNewPH:'Your own habit (e.g. play guitar)'}};
 for(const l in M)Object.assign(I18N[l],M[l]);
 S.customHabits=S.customHabits||[];
-const DEF=['water','sport','sleep','nophone','outside','meditate','read','study','meal','friend','tidy','gratitude'];
+const DEF=['water','sport','sleep','nophone','outside','meditate','read','study','meal','friend','tidy','gratitude','gf'];
 const all=()=>[...DEF.map(id=>({id,name:t('h_'+id)})),...S.customHabits.map(h=>({id:h.id,name:h.name,custom:true}))];
 function streak(id){let n=0,d=new Date();d.setHours(12,0,0,0);
  if(!(S.habits[dk(d)]||[]).includes(id))d=new Date(d-DAY);
